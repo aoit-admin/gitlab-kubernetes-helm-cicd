@@ -27,3 +27,4 @@ This is a strong portfolio project because it demonstrates containerization, Kub
 
 1. Project architecture
 Spring Boot Microservices Deployment to Kubernetes with Helm via GitLab CI - Kemane Donfack
+<img width="3406" height="1590" alt="image" src="https://github.com/user-attachments/assets/67909edb-20a6-4b3c-bc55-798b187adcb5" />
